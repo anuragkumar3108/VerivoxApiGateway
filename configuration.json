@@ -3,658 +3,658 @@
     // User API gateway routes
     {
       "DownstreamPathTemplate": "/api/User/GetAllUsers",
-      "DownstreamScheme": "https",
+      "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "localhost",
-          "Port": 7199
+          "Host": "verivox-verivox.host-1",
+          "Port": 80
         }
       ],
       "UpstreamPathTemplate": "/getusers",
-      "UpstreamHttpMethod": [ "GET" ]
+      "UpstreamHttpMethod": ["GET"]
     },
     {
       "DownstreamPathTemplate": "/api/User/login",
-      "DownstreamScheme": "https",
+      "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "localhost",
-          "Port": 7199
+          "Host": "verivox-verivox.host-1",
+          "Port": 80
         }
       ],
       "UpstreamPathTemplate": "/userlogin",
-      "UpstreamHttpMethod": [ "POST" ]
+      "UpstreamHttpMethod": ["POST"]
     },
 
     // company contact api routes
     {
       "DownstreamPathTemplate": "/api/User/CreateContact",
-      "DownstreamScheme": "https",
+      "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "localhost",
-          "Port": 7199
+          "Host": "verivox-verivox.host-1",
+          "Port": 80
         }
       ],
       "UpstreamPathTemplate": "/CreateCompanyContact",
-      "UpstreamHttpMethod": [ "POST" ]
+      "UpstreamHttpMethod": ["POST"]
     },
     {
       "DownstreamPathTemplate": "/api/User",
-      "DownstreamScheme": "https",
+      "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "localhost",
-          "Port": 7199
+          "Host": "verivox-verivox.host-1",
+          "Port": 80
         }
       ],
       "UpstreamPathTemplate": "/GetCompanyContacts",
-      "UpstreamHttpMethod": [ "GET" ]
+      "UpstreamHttpMethod": ["GET"]
     },
     {
       "DownstreamPathTemplate": "/api/User/editContact",
-      "DownstreamScheme": "https",
+      "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "localhost",
-          "Port": 7199
+          "Host": "verivox-verivox.host-1",
+          "Port": 80
         }
       ],
       "UpstreamPathTemplate": "/EditCompanyContact",
-      "UpstreamHttpMethod": [ "PUT" ]
+      "UpstreamHttpMethod": ["PUT"]
     },
     {
       "DownstreamPathTemplate": "/api/User/deleteContact",
-      "DownstreamScheme": "https",
+      "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "localhost",
-          "Port": 7199
+          "Host": "verivox-verivox.host-1",
+          "Port": 80
         }
       ],
       "UpstreamPathTemplate": "/DeleteCompanyContact",
-      "UpstreamHttpMethod": [ "PUT" ]
+      "UpstreamHttpMethod": ["PUT"]
     },
 
     // product contact api routes
     {
       "DownstreamPathTemplate": "/api/User/createProductContact",
-      "DownstreamScheme": "https",
+      "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "localhost",
-          "Port": 7199
+          "Host": "verivox-verivox.host-1",
+          "Port": 80
         }
       ],
       "UpstreamPathTemplate": "/CreateProductContact",
-      "UpstreamHttpMethod": [ "POST" ]
+      "UpstreamHttpMethod": ["POST"]
     },
     {
       "DownstreamPathTemplate": "/api/User/GetProductContact",
-      "DownstreamScheme": "https",
+      "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "localhost",
-          "Port": 7199
+          "Host": "verivox-verivox.host-1",
+          "Port": 80
         }
       ],
       "UpstreamPathTemplate": "/GetProductContacts",
-      "UpstreamHttpMethod": [ "GET" ]
+      "UpstreamHttpMethod": ["GET"]
     },
     {
       "DownstreamPathTemplate": "/api/User/editProductContact",
-      "DownstreamScheme": "https",
+      "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "localhost",
-          "Port": 7199
+          "Host": "verivox-verivox.host-1",
+          "Port": 80
         }
       ],
       "UpstreamPathTemplate": "/EditProductContact",
-      "UpstreamHttpMethod": [ "PUT" ]
+      "UpstreamHttpMethod": ["PUT"]
     },
     {
       "DownstreamPathTemplate": "/api/User/deleteProductContact",
-      "DownstreamScheme": "https",
+      "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "localhost",
-          "Port": 7199
+          "Host": "verivox-verivox.host-1",
+          "Port": 80
         }
       ],
       "UpstreamPathTemplate": "/DeleteProductContact",
-      "UpstreamHttpMethod": [ "PUT" ]
+      "UpstreamHttpMethod": ["PUT"]
     },
 
     // company api routes
     {
       "DownstreamPathTemplate": "/api/Company",
-      "DownstreamScheme": "https",
+      "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "localhost",
-          "Port": 7199
+          "Host": "verivox-verivox.host-1",
+          "Port": 80
         }
       ],
       "UpstreamPathTemplate": "/DisplayCompanies",
-      "UpstreamHttpMethod": [ "GET" ]
+      "UpstreamHttpMethod": ["GET"]
     },
     {
       "DownstreamPathTemplate": "/api/Company",
-      "DownstreamScheme": "https",
+      "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "localhost",
-          "Port": 7199
+          "Host": "verivox-verivox.host-1",
+          "Port": 80
         }
       ],
       "UpstreamPathTemplate": "/CreateCompany",
-      "UpstreamHttpMethod": [ "POST" ]
+      "UpstreamHttpMethod": ["POST"]
     },
     {
       "DownstreamPathTemplate": "/api/Company/getSingleCompany",
-      "DownstreamScheme": "https",
+      "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "localhost",
-          "Port": 7199
+          "Host": "verivox-verivox.host-1",
+          "Port": 80
         }
       ],
       "UpstreamPathTemplate": "/DisplaySingleCompany",
-      "UpstreamHttpMethod": [ "GET" ]
+      "UpstreamHttpMethod": ["GET"]
     },
     {
       "DownstreamPathTemplate": "/api/Company/companyindustry",
-      "DownstreamScheme": "https",
+      "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "localhost",
-          "Port": 7199
+          "Host": "verivox-verivox.host-1",
+          "Port": 80
         }
       ],
       "UpstreamPathTemplate": "/GetCompanyIndustries",
-      "UpstreamHttpMethod": [ "GET" ]
+      "UpstreamHttpMethod": ["GET"]
     },
     {
       "DownstreamPathTemplate": "/api/Company/{id}",
-      "DownstreamScheme": "https",
+      "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "localhost",
-          "Port": 7199
+          "Host": "verivox-verivox.host-1",
+          "Port": 80
         }
       ],
       "UpstreamPathTemplate": "/GetCompanyById/{id}",
-      "UpstreamHttpMethod": [ "GET" ]
+      "UpstreamHttpMethod": ["GET"]
     },
     {
       "DownstreamPathTemplate": "/api/Company/{id}",
-      "DownstreamScheme": "https",
+      "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "localhost",
-          "Port": 7199
+          "Host": "verivox-verivox.host-1",
+          "Port": 80
         }
       ],
       "UpstreamPathTemplate": "/DeleteCompanyById/{id}",
-      "UpstreamHttpMethod": [ "DELETE" ]
+      "UpstreamHttpMethod": ["DELETE"]
     },
     {
       "DownstreamPathTemplate": "/api/Company/{id}",
-      "DownstreamScheme": "https",
+      "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "localhost",
-          "Port": 7199
+          "Host": "verivox-verivox.host-1",
+          "Port": 80
         }
       ],
       "UpstreamPathTemplate": "/EditCompanyById/{id}",
-      "UpstreamHttpMethod": [ "PUT" ]
+      "UpstreamHttpMethod": ["PUT"]
     },
     {
       "DownstreamPathTemplate": "/api/Company/companystatechange/{id}",
-      "DownstreamScheme": "https",
+      "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "localhost",
-          "Port": 7199
+          "Host": "verivox-verivox.host-1",
+          "Port": 80
         }
       ],
       "UpstreamPathTemplate": "/ChangeCompanyStateById/{id}",
-      "UpstreamHttpMethod": [ "PUT" ]
+      "UpstreamHttpMethod": ["PUT"]
     },
 
     // api routing for dashboard apis
     {
       "DownstreamPathTemplate": "/api/Dashboard",
-      "DownstreamScheme": "https",
+      "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "localhost",
-          "Port": 7199
+          "Host": "verivox-verivox.host-1",
+          "Port": 80
         }
       ],
       "UpstreamPathTemplate": "/GetProductsForDashboard",
-      "UpstreamHttpMethod": [ "GET" ]
+      "UpstreamHttpMethod": ["GET"]
     },
     {
       "DownstreamPathTemplate": "/api/Dashboard/ResponseData",
-      "DownstreamScheme": "https",
+      "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "localhost",
-          "Port": 7199
+          "Host": "verivox-verivox.host-1",
+          "Port": 80
         }
       ],
       "UpstreamPathTemplate": "/GetResponseDataForDashboard",
-      "UpstreamHttpMethod": [ "GET" ]
+      "UpstreamHttpMethod": ["GET"]
     },
     {
       "DownstreamPathTemplate": "/api/Dashboard/{FormId}",
-      "DownstreamScheme": "https",
+      "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "localhost",
-          "Port": 7199
+          "Host": "verivox-verivox.host-1",
+          "Port": 80
         }
       ],
       "UpstreamPathTemplate": "/Dashboard{FormId}",
-      "UpstreamHttpMethod": [ "GET" ]
+      "UpstreamHttpMethod": ["GET"]
     },
 
     // api routing for form apis
     {
       "DownstreamPathTemplate": "/api/Form",
-      "DownstreamScheme": "https",
+      "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "localhost",
-          "Port": 7199
+          "Host": "verivox-verivox.host-1",
+          "Port": 80
         }
       ],
       "UpstreamPathTemplate": "/GetAllForms",
-      "UpstreamHttpMethod": [ "GET" ]
+      "UpstreamHttpMethod": ["GET"]
     },
     {
       "DownstreamPathTemplate": "/api/Form",
-      "DownstreamScheme": "https",
+      "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "localhost",
-          "Port": 7199
+          "Host": "verivox-verivox.host-1",
+          "Port": 80
         }
       ],
       "UpstreamPathTemplate": "/CreateForm",
-      "UpstreamHttpMethod": [ "POST" ]
+      "UpstreamHttpMethod": ["POST"]
     },
     {
       "DownstreamPathTemplate": "/api/Form/{Id}",
-      "DownstreamScheme": "https",
+      "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "localhost",
-          "Port": 7199
+          "Host": "verivox-verivox.host-1",
+          "Port": 80
         }
       ],
       "UpstreamPathTemplate": "/GetFormById/{Id}",
-      "UpstreamHttpMethod": [ "GET" ]
+      "UpstreamHttpMethod": ["GET"]
     },
     {
       "DownstreamPathTemplate": "/api/Form/{Id}",
-      "DownstreamScheme": "https",
+      "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "localhost",
-          "Port": 7199
+          "Host": "verivox-verivox.host-1",
+          "Port": 80
         }
       ],
       "UpstreamPathTemplate": "/EditFormById/{Id}",
-      "UpstreamHttpMethod": [ "PUT" ]
+      "UpstreamHttpMethod": ["PUT"]
     },
     {
       "DownstreamPathTemplate": "/api/Form/{Id}",
-      "DownstreamScheme": "https",
+      "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "localhost",
-          "Port": 7199
+          "Host": "verivox-verivox.host-1",
+          "Port": 80
         }
       ],
       "UpstreamPathTemplate": "/DeleteFormById/{Id}",
-      "UpstreamHttpMethod": [ "DELETE" ]
+      "UpstreamHttpMethod": ["DELETE"]
     },
     {
       "DownstreamPathTemplate": "/api/Form/FormStatusChange{Id}",
-      "DownstreamScheme": "https",
+      "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "localhost",
-          "Port": 7199
+          "Host": "verivox-verivox.host-1",
+          "Port": 80
         }
       ],
       "UpstreamPathTemplate": "/ChangeFormStatus/{Id}",
-      "UpstreamHttpMethod": [ "PUT" ]
+      "UpstreamHttpMethod": ["PUT"]
     },
     {
       "DownstreamPathTemplate": "/api/Form/GetCreatedBy/{Id}",
-      "DownstreamScheme": "https",
+      "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "localhost",
-          "Port": 7199
+          "Host": "verivox-verivox.host-1",
+          "Port": 80
         }
       ],
       "UpstreamPathTemplate": "/GetCreatedBy/{Id}",
-      "UpstreamHttpMethod": [ "GET" ]
+      "UpstreamHttpMethod": ["GET"]
     },
     {
       "DownstreamPathTemplate": "/api/Form/GetAllCompanies",
-      "DownstreamScheme": "https",
+      "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "localhost",
-          "Port": 7199
+          "Host": "verivox-verivox.host-1",
+          "Port": 80
         }
       ],
       "UpstreamPathTemplate": "/GetAllCompaniesForForm",
-      "UpstreamHttpMethod": [ "GET" ]
+      "UpstreamHttpMethod": ["GET"]
     },
     {
       "DownstreamPathTemplate": "/api/Form/GetAllProducts",
-      "DownstreamScheme": "https",
+      "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "localhost",
-          "Port": 7199
+          "Host": "verivox-verivox.host-1",
+          "Port": 80
         }
       ],
       "UpstreamPathTemplate": "/GetAllProductsForForm",
-      "UpstreamHttpMethod": [ "GET" ]
+      "UpstreamHttpMethod": ["GET"]
     },
     {
       "DownstreamPathTemplate": "/api/Form/GetUrlText",
-      "DownstreamScheme": "https",
+      "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "localhost",
-          "Port": 7199
+          "Host": "verivox-verivox.host-1",
+          "Port": 80
         }
       ],
       "UpstreamPathTemplate": "/GetUrlText",
-      "UpstreamHttpMethod": [ "GET" ]
+      "UpstreamHttpMethod": ["GET"]
     },
     {
       "DownstreamPathTemplate": "/api/Form/createLinks",
-      "DownstreamScheme": "https",
+      "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "localhost",
-          "Port": 7199
+          "Host": "verivox-verivox.host-1",
+          "Port": 80
         }
       ],
       "UpstreamPathTemplate": "/CreateLinks",
-      "UpstreamHttpMethod": [ "POST" ]
+      "UpstreamHttpMethod": ["POST"]
     },
     {
       "DownstreamPathTemplate": "/api/Form/GetAllLinks",
-      "DownstreamScheme": "https",
+      "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "localhost",
-          "Port": 7199
+          "Host": "verivox-verivox.host-1",
+          "Port": 80
         }
       ],
       "UpstreamPathTemplate": "/GetAllLinks",
-      "UpstreamHttpMethod": [ "GET" ]
+      "UpstreamHttpMethod": ["GET"]
     },
     {
       "DownstreamPathTemplate": "/api/Form/GetFormName",
-      "DownstreamScheme": "https",
+      "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "localhost",
-          "Port": 7199
+          "Host": "verivox-verivox.host-1",
+          "Port": 80
         }
       ],
       "UpstreamPathTemplate": "/GetFormName",
-      "UpstreamHttpMethod": [ "GET" ]
+      "UpstreamHttpMethod": ["GET"]
     },
     {
       "DownstreamPathTemplate": "/api/Form/GetLogo",
-      "DownstreamScheme": "https",
+      "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "localhost",
-          "Port": 7199
+          "Host": "verivox-verivox.host-1",
+          "Port": 80
         }
       ],
       "UpstreamPathTemplate": "/GetLogo",
-      "UpstreamHttpMethod": [ "GET" ]
+      "UpstreamHttpMethod": ["GET"]
     },
     {
       "DownstreamPathTemplate": "/api/Form/LinksCount",
-      "DownstreamScheme": "https",
+      "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "localhost",
-          "Port": 7199
+          "Host": "verivox-verivox.host-1",
+          "Port": 80
         }
       ],
       "UpstreamPathTemplate": "/GetLinksCount",
-      "UpstreamHttpMethod": [ "GET" ]
+      "UpstreamHttpMethod": ["GET"]
     },
     {
       "DownstreamPathTemplate": "/api/Form/isAuthorized",
-      "DownstreamScheme": "https",
+      "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "localhost",
-          "Port": 7199
+          "Host": "verivox-verivox.host-1",
+          "Port": 80
         }
       ],
       "UpstreamPathTemplate": "/IsAuthorizedForForm",
-      "UpstreamHttpMethod": [ "GET" ]
+      "UpstreamHttpMethod": ["GET"]
     },
     {
       "DownstreamPathTemplate": "/api/Form/customerForm",
-      "DownstreamScheme": "https",
+      "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "localhost",
-          "Port": 7199
+          "Host": "verivox-verivox.host-1",
+          "Port": 80
         }
       ],
       "UpstreamPathTemplate": "/CustomerForm",
-      "UpstreamHttpMethod": [ "GET" ]
+      "UpstreamHttpMethod": ["GET"]
     },
 
     // API routing for Link APIs
     {
       "DownstreamPathTemplate": "/api/Link",
-      "DownstreamScheme": "https",
+      "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "localhost",
-          "Port": 7199
+          "Host": "verivox-verivox.host-1",
+          "Port": 80
         }
       ],
       "UpstreamPathTemplate": "/GetToken",
-      "UpstreamHttpMethod": [ "GET" ]
+      "UpstreamHttpMethod": ["GET"]
     },
     {
       "DownstreamPathTemplate": "/api/Link",
-      "DownstreamScheme": "https",
+      "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "localhost",
-          "Port": 7199
+          "Host": "verivox-verivox.host-1",
+          "Port": 80
         }
       ],
       "UpstreamPathTemplate": "/CreateLink",
-      "UpstreamHttpMethod": [ "POST" ]
+      "UpstreamHttpMethod": ["POST"]
     },
     {
       "DownstreamPathTemplate": "/api/Link/{id}",
-      "DownstreamScheme": "https",
+      "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "localhost",
-          "Port": 7199
+          "Host": "verivox-verivox.host-1",
+          "Port": 80
         }
       ],
       "UpstreamPathTemplate": "/GetLinkById/{id}",
-      "UpstreamHttpMethod": [ "GET" ]
+      "UpstreamHttpMethod": ["GET"]
     },
     {
       "DownstreamPathTemplate": "/api/Link/{id}",
-      "DownstreamScheme": "https",
+      "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "localhost",
-          "Port": 7199
+          "Host": "verivox-verivox.host-1",
+          "Port": 80
         }
       ],
       "UpstreamPathTemplate": "/DeleteLinkById/{id}",
-      "UpstreamHttpMethod": [ "DELETE" ]
+      "UpstreamHttpMethod": ["DELETE"]
     },
     {
       "DownstreamPathTemplate": "/api/Link/form-detail/{id}",
-      "DownstreamScheme": "https",
+      "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "localhost",
-          "Port": 7199
+          "Host": "verivox-verivox.host-1",
+          "Port": 80
         }
       ],
       "UpstreamPathTemplate": "/GetFormDetail/{id}",
-      "UpstreamHttpMethod": [ "GET" ]
+      "UpstreamHttpMethod": ["GET"]
     },
     {
       "DownstreamPathTemplate": "/api/Link/Linkstatechange/{id}",
-      "DownstreamScheme": "https",
+      "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "localhost",
-          "Port": 7199
+          "Host": "verivox-verivox.host-1",
+          "Port": 80
         }
       ],
       "UpstreamPathTemplate": "/LinkStateChange/{id}",
-      "UpstreamHttpMethod": [ "PUT" ]
+      "UpstreamHttpMethod": ["PUT"]
     },
     {
       "DownstreamPathTemplate": "/api/Link/Linkdescriptionchange/{id}",
-      "DownstreamScheme": "https",
+      "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "localhost",
-          "Port": 7199
+          "Host": "verivox-verivox.host-1",
+          "Port": 80
         }
       ],
       "UpstreamPathTemplate": "/EditLink/{id}",
-      "UpstreamHttpMethod": [ "PUT" ]
+      "UpstreamHttpMethod": ["PUT"]
     },
 
     // API routing for Product APIs
     {
       "DownstreamPathTemplate": "/api/Product",
-      "DownstreamScheme": "https",
+      "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "localhost",
-          "Port": 7199
+          "Host": "verivox-verivox.host-1",
+          "Port": 80
         }
       ],
       "UpstreamPathTemplate": "/CreateProduct",
-      "UpstreamHttpMethod": [ "POST" ]
+      "UpstreamHttpMethod": ["POST"]
     },
     {
       "DownstreamPathTemplate": "/api/Product/productbycompanyid/{id}",
-      "DownstreamScheme": "https",
+      "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "localhost",
-          "Port": 7199
+          "Host": "verivox-verivox.host-1",
+          "Port": 80
         }
       ],
       "UpstreamPathTemplate": "/GetProductByCompanyId/{id}",
-      "UpstreamHttpMethod": [ "GET" ]
+      "UpstreamHttpMethod": ["GET"]
     },
     {
       "DownstreamPathTemplate": "/api/Product/{id}",
-      "DownstreamScheme": "https",
+      "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "localhost",
-          "Port": 7199
+          "Host": "verivox-verivox.host-1",
+          "Port": 80
         }
       ],
       "UpstreamPathTemplate": "/GetProductById/{id}",
-      "UpstreamHttpMethod": [ "GET" ]
+      "UpstreamHttpMethod": ["GET"]
     },
     {
       "DownstreamPathTemplate": "/api/Product/{id}",
-      "DownstreamScheme": "https",
+      "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "localhost",
-          "Port": 7199
+          "Host": "verivox-verivox.host-1",
+          "Port": 80
         }
       ],
       "UpstreamPathTemplate": "/DeleteProductById/{id}",
-      "UpstreamHttpMethod": [ "DELETE" ]
+      "UpstreamHttpMethod": ["DELETE"]
     },
     {
       "DownstreamPathTemplate": "/api/Product/{id}",
-      "DownstreamScheme": "https",
+      "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "localhost",
-          "Port": 7199
+          "Host": "verivox-verivox.host-1",
+          "Port": 80
         }
       ],
       "UpstreamPathTemplate": "/EditProductById/{id}",
-      "UpstreamHttpMethod": [ "PUT" ]
+      "UpstreamHttpMethod": ["PUT"]
     },
     {
       "DownstreamPathTemplate": "/api/Product/productstatechange/{id}",
-      "DownstreamScheme": "https",
+      "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "localhost",
-          "Port": 7199
+          "Host": "verivox-verivox.host-1",
+          "Port": 80
         }
       ],
       "UpstreamPathTemplate": "/ProductStateChnageById/{id}",
-      "UpstreamHttpMethod": [ "PUT" ]
+      "UpstreamHttpMethod": ["PUT"]
     },
 
     // Response APIs routing
     {
       "DownstreamPathTemplate": "/api/Response",
-      "DownstreamScheme": "https",
+      "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "localhost",
-          "Port": 7199
+          "Host": "verivox-verivox.host-1",
+          "Port": 80
         }
       ],
       "UpstreamPathTemplate": "/Response",
-      "UpstreamHttpMethod": [ "POST" ]
+      "UpstreamHttpMethod": ["POST"]
     },
     {
       "DownstreamPathTemplate": "/api/ResponseAnswer",
-      "DownstreamScheme": "https",
+      "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "localhost",
-          "Port": 7199
+          "Host": "verivox-verivox.host-1",
+          "Port": 80
         }
       ],
       "UpstreamPathTemplate": "/ResponseAnswer",
-      "UpstreamHttpMethod": [ "POST" ]
-    },
+      "UpstreamHttpMethod": ["POST"]
+    }
   ],
   "GlobalConfiguration": {
-    "BaseUrl": "https://localhost:7240"
+    "BaseUrl": "https://verivox-verivox.host-1:7240"
   }
 }
