@@ -1,5 +1,10 @@
+using Microsoft.AspNetCore.Authentication.Certificate;
+using Microsoft.AspNetCore.Server.Kestrel.Https;
 using Ocelot.DependencyInjection;
 using Ocelot.Middleware;
+using Ocelot.Values;
+using System.Net;
+using System.Security.Cryptography.X509Certificates;
 
 
 var builder = WebApplication.CreateBuilder(args);
@@ -14,12 +19,29 @@ builder.Services.AddCors(options =>
         policy =>
         {
             policy.WithOrigins("http://localhost:3000")
+                .AllowAnyMethod()
                 .AllowAnyHeader()
-                .AllowAnyMethod();
+                .AllowCredentials();
         });
 });
 
+
+builder.WebHost.ConfigureKestrel(serverOptions =>
+{
+    serverOptions.ConfigureEndpointDefaults(listenOptions =>
+    {
+        //Uncomment this when u are directly running apigateway 
+        //listenOptions.UseHttps("C:\\Users\\Anurag\\Documents\\CustomerFeedbackForm\\FeedbackForm\\VeriVoxApiGateway\\cert\\ApiGatewaySslCertificate.pfx", "password");
+
+        //Uncomment this when u r running from docker
+        listenOptions.UseHttps("/https/ApiGatewaySslCertificate.pfx", "password");
+    });
+});
+
 var app = builder.Build();
+
+app.UseAuthentication();
+app.UseAuthorization();
 
 app.UseRouting();
 
